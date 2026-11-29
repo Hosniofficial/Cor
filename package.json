@@ -1,7 +1,8 @@
 {
   "name": "caesar-game",
   "scripts": {
-    "build:game-css": "node scripts/build-game-css.js"
+    "build:game-css": "node scripts/build-game-css.js",
+    "build:game-client": "node scripts/build-game-client.js"
   },
   "dependencies": {
     "mysql2": "^3.24.6",
